@@ -1,0 +1,4 @@
+Hello,
+Welcome to my Python journey!
+This is a complex course but I'll keep trying.
+Practicing and deep learning is the plan.
